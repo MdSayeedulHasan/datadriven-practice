@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/true_jay_7289), committed 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-11-27 |
-| [A Number for the Seller](./practice/data_modeling/a-number-for-the-seller) | Data Modeling | Medium | 2026-11-27 |
+| [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-11-27 |
 | [Still Standing](./practice/spark/still-standing) | Spark | Hard | 2026-11-23 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-11-23 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-18 |
