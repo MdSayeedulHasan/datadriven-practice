@@ -1,6 +1,6 @@
 # Still Standing
 
-*The busiest keys are the ones that never had a deadline.*
+*The busiest keys may never die*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/still_standing)
 
